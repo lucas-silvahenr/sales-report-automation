@@ -1,0 +1,8 @@
+{
+    "base_dir": "Your base directory",
+    "key": "Your key",
+    "your_email": "Your email",
+    "emails": [
+        "Email list"
+    ]
+}
